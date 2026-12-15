@@ -9,7 +9,7 @@ controllers:
       inkvoice:
         image:
           repository: ghcr.io/pigontech/inkvoice
-          tag: 0.3
+          tag: 0.6
 
         securityContext:
           allowPrivilegeEscalation: false
